@@ -1,0 +1,1 @@
+Automated instructions and script for extracting and submitting the chart values using Python/Requests.
